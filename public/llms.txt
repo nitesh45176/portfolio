@@ -16,7 +16,7 @@ Nitesh Kumar Mishra builds multi-agent and LLM-powered applications, reliable AP
 
 ## Selected projects
 
-- [TripMate AI](https://tripmate-ai-j9uw.onrender.com/) — multi-agent travel planner.
+- [TripMate AI](https://trip-mate-ai-final-unwl.vercel.app/) — multi-agent travel planner.
 - [CivicAI](https://civic-ai-tech.vercel.app/) — AI-powered municipal grievance platform.
 - [Cashora](https://cashora-ai.vercel.app/) — personal finance platform with an agentic assistant.
 - [ResonoAI](https://resono-ai.vercel.app/) — AI voice platform.

@@ -19,7 +19,7 @@ export const projects = [
     ],
     technologies: ["FastAPI", "LangGraph", "Groq", "PostgreSQL", "MCP"],
     categories: ["AI", "AI/ML"],
-    liveUrl: "https://tripmate-ai-j9uw.onrender.com/",
+    liveUrl: "https://trip-mate-ai-final-unwl.vercel.app/",
     githubUrl: "https://github.com/nitesh45176/TripMate-AI-Final",
     image: "/projects/tripmateai.png",
     imageWidths: [640, 1200, 1600],
