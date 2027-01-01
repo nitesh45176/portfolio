@@ -66,7 +66,7 @@ This is my personal developer portfolio built with **React**, **Tailwind CSS**, 
 
 | Project | Category | Description | Stack |
 |---|---|---|---|
-| **TripMate AI** | AI, AI/ML | Multi-agent travel planner with live data and approval gates | FastAPI, LangGraph, Groq, PostgreSQL, MCP |
+| **TripMate AI** | AI, AI/ML | multi-agent travel planner with live data and approval gates | FastAPI, LangGraph, Groq, PostgreSQL, MCP |
 | **CivicAI** | AI, AI/ML | AI-powered municipal grievance and issue-tracking platform | FastAPI, React, Computer Vision, Multimodal AI |
 | **Credit Risk Prediction** | Machine Learning | Estimates loan-default probability from applicant and loan details; applies a saved threshold for high/low risk and includes notebook model comparison and SHAP analysis | Python, scikit-learn, XGBoost, SHAP, FastAPI |
 | **Cashora** | AI, AI/ML | Personal finance analysis platform with an agentic AI assistant | Python, FastAPI, React, PostgreSQL, LangGraph, Groq |
